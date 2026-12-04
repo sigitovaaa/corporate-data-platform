@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-04T17:54:54",
+  "services": [
+    {
+      "service": "db",
+      "status": "running",
+      "health": "healthy"
+    },
+    {
+      "service": "airflow",
+      "status": "running",
+      "health": "not_configured"
+    },
+    {
+      "service": "rustfs",
+      "status": "running",
+      "health": "not_configured"
+    },
+    {
+      "service": "grafana",
+      "status": "running",
+      "health": "not_configured"
+    }
+  ]
+}

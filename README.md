@@ -104,3 +104,13 @@ Corporate Data Platform – Overview
 ```
 grafana/dashboards/corporate-overview.json
 ```
+## Технический мониторинг
+Для диагностики компонентов используется Docker Compose и Python-скрипт:
+```
+python scripts/check_services.py
+```
+Скрипт проверяет состояние контейнеров и сохраняет отчет в JSON.
+Документация:
+```
+docs/service-monitoring.md
+```
